@@ -4,6 +4,8 @@
 
 `speedyindex-mcp` connects AI assistants such as Claude, Cursor and VS Code to SpeedyIndex, a service for link indexing, Google, Bing and Yandex index checking and Google rank tracking. Ask in plain words: "which of these URLs are not in Google's index?", "what moved in my rankings since the last check?", "is my site cited in the AI Overview for this keyword?". It is built on the [SpeedyIndex API](https://en.speedyindex.com/api.php) and the [`speedyindex`](https://www.npmjs.com/package/speedyindex) Node.js client.
 
+**In Claude:** SpeedyIndex is listed in the [Claude connectors directory](https://claude.ai/directory/connectors/speedyindex). Find it in Claude's connectors, click Connect and sign in with your SpeedyIndex API key; no config file needed. Step-by-step guide with screenshots: [en.speedyindex.com/claude-connector/](https://en.speedyindex.com/claude-connector/).
+
 ## Tools
 
 The npm package (`stdio`) has 14 tools:
@@ -91,6 +93,7 @@ The hosted server has 22 tools: 15 read-only and 7 that change the account (mark
 
 ## Listed on
 
+- [Claude connectors directory](https://claude.ai/directory/connectors/speedyindex)
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.uskotoivo81-netizen/speedyindex) (`io.github.uskotoivo81-netizen/speedyindex`)
 - [Glama](https://glama.ai/mcp/servers/uskotoivo81-netizen/speedyindex-mcp)
 - [mcp.so](https://mcp.so/servers/speedyindex-mcp-server)
@@ -99,6 +102,8 @@ The hosted server has 22 tools: 15 read-only and 7 that change the account (mark
 - [npm](https://www.npmjs.com/package/speedyindex-mcp)
 
 The SpeedyIndex REST API behind it: [docs](https://en.speedyindex.com/api.php), [OpenAPI](https://en.speedyindex.com/openapi.yaml), [Postman](https://www.postman.com/speedyindex/speedyindex-api), [RapidAPI](https://rapidapi.com/lindabjorkvin/api/speedyindex2).
+
+Claude is a trademark of Anthropic. SpeedyIndex is an independent service listed in the Claude connectors directory; it is not affiliated with or endorsed by Anthropic.
 
 ## License
 
